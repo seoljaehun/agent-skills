@@ -23,7 +23,7 @@ description: Use when a user wants to draft, update, organize, or review Markdow
 4. **작성:** 프로젝트는 [project-docs.md](references/project-docs.md), 연구·실험은 [research-docs.md](references/research-docs.md)를 읽고 관련 `assets/templates/`만 사용한다. 혼합 작업이면 둘 다 읽는다.
 5. **연결·갱신:** 문서가 여럿이거나 기존 문서 수정이면 [traceability.md](references/traceability.md)를 읽어 ID·출처·중복·파급 영향을 정리한다.
 6. **검증:** [validation.md](references/validation.md)를 읽고 본문을 검토한다. 로컬 접근·Python 실행이 가능하면 **프로젝트 폴더가 아닌 이 스킬의 `SKILL.md`가 있는 디렉터리**에서 `scripts/validate_documents.py`의 절대 경로를 구성해 실행한다. 현재 작업 디렉터리를 스킬 폴더라고 가정하지 않는다.
-7. **인계:** Codex 진행을 희망하면 [handoff.md](references/handoff.md)를 읽고 관련 경로와 `$speckit-specify`/`$speckit-plan`용 요청문을 제공한다.
+7. **인계:** Codex 진행을 희망하면 [handoff.md](references/handoff.md)를 읽고, 현재 진행 단계와 실제 존재하는 산출물을 확인해 공식 Spec Kit 흐름 중 필요한 단계의 요청문을 제공한다. 전체 흐름을 요청하면 단계 순서와 선행 산출물의 연결을 함께 안내한다.
 
 ## 공통 판단 기준
 
