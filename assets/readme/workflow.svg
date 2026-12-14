@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="342" viewBox="0 0 1040 342" role="img" aria-labelledby="title desc">
+  <title id="title">DocFlow and Spec Run workflow</title>
+  <desc id="desc">Ideas and decisions are organized by DocFlow into project, research and kickoff documents. Spec Run proceeds through Constitution, Run A, Run B, Run C and optional Converge. Project-level changes return to DocFlow after impact analysis.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <rect width="1040" height="342" fill="#ffffff"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" fill="#24292f">
+    <g fill="none" stroke="#d0d7de" stroke-width="1">
+      <rect x="16.5" y="12.5" width="1007" height="134" rx="3"/>
+      <rect x="16.5" y="172.5" width="1007" height="134" rx="3"/>
+    </g>
+    <g font-size="15" font-weight="600">
+      <text x="32" y="36">DocFlow <tspan font-weight="400" fill="#57606a">/ Project design</tspan></text>
+      <text x="32" y="196">Spec Run <tspan font-weight="400" fill="#57606a">/ Feature development with Spec Kit</tspan></text>
+    </g>
+    <g fill="#f6f8fa" stroke="#8c959f" stroke-width="1.1">
+      <rect x="32" y="51" width="270" height="79" rx="3"/>
+      <rect x="357" y="51" width="270" height="79" rx="3"/>
+      <rect x="682" y="51" width="326" height="79" rx="3"/>
+      <rect x="32" y="211" width="180" height="79" rx="3"/>
+      <rect x="231" y="211" width="180" height="79" rx="3"/>
+      <rect x="430" y="211" width="180" height="79" rx="3"/>
+      <rect x="629" y="211" width="180" height="79" rx="3"/>
+      <rect x="828" y="211" width="180" height="79" rx="3" stroke-dasharray="4 3"/>
+    </g>
+    <g text-anchor="middle" font-size="16" font-weight="600">
+      <text x="167" y="79">Ideas &amp; Decisions</text>
+      <text x="492" y="79">DocFlow</text>
+      <text x="845" y="79">Design Documents</text>
+      <text x="122" y="238">Constitution</text>
+      <text x="321" y="238">Run A</text>
+      <text x="520" y="238">Run B</text>
+      <text x="719" y="238">Run C</text>
+      <text x="918" y="238">Converge</text>
+    </g>
+    <g text-anchor="middle" font-size="12.5" fill="#57606a">
+      <text x="167" y="100">Conversations · Existing files</text>
+      <text x="167" y="116">Goals · Constraints</text>
+      <text x="492" y="100">Create · Update · Review</text>
+      <text x="492" y="116">Kickoff</text>
+      <text x="845" y="100" font-family="Consolas, 'Liberation Mono', monospace">docs/ · study/ · kickoff/</text>
+      <text x="845" y="116">Project, research &amp; handoff</text>
+      <text x="122" y="259">Development</text>
+      <text x="122" y="275">principles</text>
+      <text x="321" y="259">Specify → Clarify</text>
+      <text x="520" y="259">Plan → Checklist</text>
+      <text x="520" y="275">→ Tasks → Analyze</text>
+      <text x="719" y="259">Pre-start check</text>
+      <text x="719" y="275">→ Selected tasks</text>
+      <text x="918" y="259">Final verification</text>
+      <text x="918" y="275">If installed</text>
+    </g>
+    <g fill="none" stroke="#57606a" stroke-width="1.25" marker-end="url(#arrow)">
+      <path d="M302 90.5 H352"/>
+      <path d="M627 90.5 H677"/>
+      <path d="M845 146.5 V168"/>
+      <path d="M212 250.5 H227"/>
+      <path d="M411 250.5 H426"/>
+      <path d="M610 250.5 H625"/>
+      <path d="M809 250.5 H824"/>
+    </g>
+    <text x="32" y="327" font-size="12.5" fill="#57606a"><tspan font-weight="600">Project-level changes:</tspan> Impact analysis → Return to DocFlow</text>
+    <text x="1008" y="327" font-size="12.5" fill="#57606a" text-anchor="end">Stops at run boundaries</text>
+  </g>
+</svg>
