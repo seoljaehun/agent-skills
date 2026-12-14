@@ -1,17 +1,19 @@
-# {{프로젝트 이름}} — 로드맵
+# {{Project name}} — Roadmap
 
-## 단계별 목표
+> Document status: {{Draft/Final}}
+> Updated: {{YYYY-MM-DD}}
+> Sources: {{conversation or document sources}}
 
-| 단계 | 목표/산출물 | 선행 조건 | 완료 기준 | 상태 |
-| --- | --- | --- | --- | --- |
-| 1 | {{단계 목표}} | {{선행 사항}} | {{검증 조건}} | {{상태}} |
+## Phases
 
-## 의존성과 위험
+| Phase | Goal | Features | Prerequisites | Done criteria | Progress |
+| --- | --- | --- | --- | --- | --- |
+| 1 | {{state to reach}} | {{feature names; link each feature doc once it exists}} | {{required earlier phases or decisions}} | {{how completion is judged}} | {{Planned/In progress/Done}} |
 
-- {{단계 간 의존·블로커·리스크}}
+## Dependencies and risks
 
-## 미결정 사항
+- {{dependencies between phases, likely blockers}}
 
-- {{결정할 일정·범위·우선순위 또는 없음}}
+## Open items
 
-> 이 로드맵은 공식 Spec Kit의 `tasks.md`를 대체하지 않는다.
+- {{scope, priority, or schedule to decide, or none}}

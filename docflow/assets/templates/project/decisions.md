@@ -1,11 +1,15 @@
-# {{프로젝트 이름}} — 결정 기록
+# {{Project name}} — Decision Records
 
-## DEC-001 — {{결정 제목}}
+> Document status: {{Draft/Final}}
+> Updated: {{YYYY-MM-DD}}
+> Sources: {{conversation or document sources}}
 
-- 상태: {{확정/제안/대체됨}}
-- 날짜: {{확인된 날짜 또는 미기재}}
-- 상황: {{결정 배경}}
-- 선택지: {{주요 대안과 차이}}
-- 결정 및 근거: {{사용자에게 확인된 결정}}
-- 영향: {{연결된 FR/NFR/CON/H/EXP ID 및 문서}}
-- 대체 관계: {{없음 또는 다른 결정 ID}}
+## DEC-001 — {{decision title}}
+
+- Status: {{Proposed/Confirmed/Superseded}}
+- Date: {{confirmed date, or not recorded}}
+- Context: {{why a decision was needed}}
+- Alternatives: {{options considered and how they differ}}
+- Decision: {{choice and reason}}
+- Consequences: {{affected requirement and experiment IDs, and architecture sections}}
+- Superseded by: {{none / link to the DEC that replaces this one}}

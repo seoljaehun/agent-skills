@@ -1,32 +1,28 @@
-# {{프로젝트 이름}} — 프로젝트 개요
+# {{Project name}} — Project Overview
 
-> 문서 상태: {{확정/초안}}
-> 근거: {{사용자 대화 또는 기존 문서}}
+> Document status: {{Draft/Final}}
+> Updated: {{YYYY-MM-DD}}
+> Sources: {{conversation or document sources}}
 
-## 배경과 문제
+## Background and problem
 
-{{프로젝트가 필요한 이유와 현재 문제}}
+{{Why this is needed and what the current problem is}}
 
-## 목표 및 성공 기준
+## Goal and success criteria
 
-- 목표: {{검증 가능한 목표}}
-- 성공 기준: {{명확한 확인 방법 또는 미결정}}
+- Goal: {{verifiable project goal}}
+- Success criteria: {{how the whole project is judged, or Open}}
 
-## 대상 및 사용 시나리오
+## Users and usage scenarios
 
-{{주요 사용자·연구자·사용 방식}}
+{{Main users and how they use it}}
 
-## 범위와 비범위
+## Scope and non-scope
 
-| 포함 | 제외 |
+| In scope | Out of scope |
 | --- | --- |
-| {{이번 범위}} | {{의도적으로 제외하는 사항}} |
+| {{project scope}} | {{what is deliberately excluded, with related DEC links}} |
 
-## 기술·운영 제약
+## Document map
 
-- {{확정된 실행 환경·하드웨어·안전·예산 제약}}
-
-## 관련 문서와 미결정 사항
-
-- 관련 문서: {{실제로 존재하는 링크만}}
-- 미결정 사항: {{질문 또는 없음}}
+- {{links to documents that exist, each with a one-line role; constraints are in requirements CON, progress in the roadmap}}

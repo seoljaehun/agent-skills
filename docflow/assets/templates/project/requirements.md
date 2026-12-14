@@ -1,26 +1,28 @@
-# {{프로젝트 이름}} — 요구사항
+# {{Project name}} — Requirements
 
-> 범위: {{문서가 적용되는 범위}}
-> 상태 표기: 확정 / 제안 / 미결정 / 가정 / 폐기·대체
+> Document status: {{Draft/Final}}
+> Updated: {{YYYY-MM-DD}}
+> Sources: {{conversation or document sources}}
+> Status values: Confirmed / Proposed / Open / Assumed / Superseded
 
-## 기능 요구사항
+## Functional requirements
 
-| ID | 요구사항 / 조건 | 수용 기준 | 상태 | 근거 |
+| ID | Requirement | Acceptance criteria | Status | Source |
 | --- | --- | --- | --- | --- |
-| FR-001 | {{행동과 조건}} | {{검증 가능한 판정}} | {{상태}} | {{출처}} |
+| FR-001 | {{condition and behavior that apply across features}} | {{verifiable criterion}} | {{status}} | {{source}} |
 
-## 품질 요구사항
+## Quality requirements
 
-| ID | 품질 속성 | 측정·확인 기준 | 상태 | 근거 |
+| ID | Quality attribute | Measurement and criterion | Status | Source |
 | --- | --- | --- | --- | --- |
-| NFR-001 | {{성능·안전·재현성 등}} | {{측정 기준 또는 미결정}} | {{상태}} | {{출처}} |
+| NFR-001 | {{shared criterion: performance, safety, reproducibility, etc.}} | {{value, unit, and measurement condition, or Open}} | {{status}} | {{source}} |
 
-## 제약과 비범위
+## Constraints
 
-| ID | 제약 | 상태 | 근거 |
+| ID | Constraint | Status | Source |
 | --- | --- | --- | --- |
-| CON-001 | {{환경·하드웨어·예산 등}} | {{상태}} | {{출처}} |
+| CON-001 | {{externally set environment, hardware, safety, or budget condition}} | {{status}} | {{source}} |
 
-## 미결정 사항 및 관련 문서
+## Open items
 
-- {{미결정 또는 없음}}
+- {{item — who decides and when, or none}}

@@ -1,4 +1,0 @@
-interface:
-  display_name: "DocFlow"
-  short_description: "프로젝트·연구·실험 사전 문서를 작성·갱신하고 Codex로 인계"
-  default_prompt: "Use $docflow to organize this conversation into the necessary project and research planning documents."

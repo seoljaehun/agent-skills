@@ -1,33 +1,31 @@
-# {{프로젝트 이름}} — 아키텍처
+# {{Project name}} — Architecture
 
-> 구분: 현재 구현 상태와 목표 설계를 혼동하지 않음
+> Document status: {{Draft/Final}}
+> Updated: {{YYYY-MM-DD}}
+> Sources: {{conversation or document sources}}
 
-## 현재 상태
+## Components
 
-{{검증된 구현 또는 아직 구현 전}}
-
-## 목표 구조와 구성요소
-
-| 구성요소 | 책임 | 인터페이스/입출력 | 관련 요구사항 | 상태 |
+| Component | Responsibility | Inputs and outputs | Related requirements | Status |
 | --- | --- | --- | --- | --- |
-| {{요소}} | {{역할}} | {{연결}} | {{FR-ID}} | {{확정/제안}} |
+| {{component}} | {{role}} | {{input → output}} | {{requirement ID links}} | {{status}} |
 
-## 데이터·제어 흐름
+## Data and control flow
 
-{{흐름과 실패·예외 처리의 주요 규칙}}
+{{normal flow between components and rules for failures and exceptions}}
 
-## 외부 의존성 및 연동 조건
+## Cross-component contracts
 
-| 의존 대상 | 목적 | 인터페이스·호환 조건 | 상태 |
+| Contract | Value or where defined | Components that follow it | Status | Source |
+| --- | --- | --- | --- | --- |
+| {{interface, data format, unit, or shared value}} | {{a value that rarely changes, or the file or document that defines it}} | {{components}} | {{status}} | {{source}} |
+
+## External dependencies
+
+| Dependency | Purpose | Version and compatibility | Status |
 | --- | --- | --- | --- |
-| {{필요한 경우만: 라이브러리·시뮬레이터·서비스·하드웨어}} | {{의존 이유}} | {{버전·입출력·제약 또는 미결정}} | {{확정/제안}} |
+| {{only libraries, tools, or devices fixed by a decision}} | {{reason}} | {{conditions}} | {{status}} |
 
-## 기술 선택 및 대안
+## Risks and open items
 
-| 결정 | 대안 | 선택 이유 | 상태 |
-| --- | --- | --- | --- |
-| {{선택}} | {{비교 후보}} | {{근거}} | {{상태}} |
-
-## 제약, 위험, 미결정
-
-- {{확정 제약 및 아직 검증할 가정}}
+- {{assumptions to verify, risks, who decides and when}}
