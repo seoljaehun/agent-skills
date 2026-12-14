@@ -1,6 +1,6 @@
 <div align="center">
 
-# Skills
+# Agent Skills
 
 프로젝트·연구 문서 관리 및 Spec Kit 실행을 위한 Agent Skills 모음.
 
